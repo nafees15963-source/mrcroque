@@ -1,0 +1,1105 @@
+{
+"pizza": [
+{
+"n": "Pizza Margherita",
+"d": "Tomatensauce und Käse"
+},
+{
+"n": "Pizza Fungi-Salami",
+"d": "Champignons, Salami und Käse"
+},
+{
+"n": "Pizza Salami",
+"d": "Salami und Käse"
+},
+{
+"n": "Pizza Schinken",
+"d": "Formschinken und Käse"
+},
+{
+"n": "Pizza Fungi",
+"d": "Champignons und Käse"
+},
+{
+"n": "Pizza Hawaii",
+"d": "Formschinken, Ananas und Käse"
+},
+{
+"n": "Pizza Prosciutto",
+"d": "Salami, Formschinken und Käse"
+},
+{
+"n": "Pizza Paradieso Salami",
+"d": "Salami, Formschinken, Champignons und Käse"
+},
+{
+"n": "Pizza Mista",
+"d": "Salami, Peperoni, Champignons und Käse"
+},
+{
+"n": "Pizza Fantasia",
+"d": "Salami, Formschinken, Zwiebeln, Peperoni, Champignons und Käse"
+},
+{
+"n": "Pizza Rustica",
+"d": "Salami, Formschinken, Zwiebeln, Thunfisch, Champignons, Paprika und Käse"
+},
+{
+"n": "Pizza Al Tonno",
+"d": "Thunfisch, Zwiebeln und Käse"
+},
+{
+"n": "Pizza Borghese",
+"d": "Hackfleisch, Zwiebeln, Paprika, Ei, Oliven und Käse"
+},
+{
+"n": "Pizza Marinara",
+"d": "Meeresfrüchte, Paprika, Oliven, frischer Knoblauch und Käse"
+},
+{
+"n": "Pizza Mr. Croque Spezial",
+"d": "Formschinken, Ananas, Champignons, Zwiebeln, Peperoni, Paprika, Mais, Hirtenkäse und Käse"
+},
+{
+"n": "Pizza Mafioso",
+"d": "Formschinken, Broccoli, Shrimps, Zwiebeln, Peperoni, Paprika, Oliven, Knoblauch und Käse"
+},
+{
+"n": "Pizza Constanta",
+"d": "Spinat, Ei, Hirtenkäse, Putenbrust, Peperoni, Knoblauch und Käse"
+},
+{
+"n": "Pizza Sole Mio",
+"d": "Formschinken, Champignons, Ei, Zwiebeln und Käse"
+},
+{
+"n": "Pizza Gorgonzola",
+"d": "Gorgonzola, Spinat, Paprika, Ei und Käse"
+},
+{
+"n": "Pizza Vegetarisch",
+"d": "Paprika, Zwiebeln, Champignons, Mais, Tomaten, Oliven und Käse"
+},
+{
+"n": "Pizza Mozzarella",
+"d": "Mozzarella-Käse, Salami, Tomaten, Zwiebeln und Käse"
+},
+{
+"n": "Pizza Favorita",
+"d": "Salami, Formschinken, Zwiebeln, Paprika und Käse"
+},
+{
+"n": "Pizza Salvatore",
+"d": "Salami, Zwiebeln, Thunfisch und Käse"
+},
+{
+"n": "Pizza Fette",
+"d": "Salami, Hirtenkäse, Oliven, Peperoni und Käse"
+},
+{
+"n": "Pizza Käse",
+"d": "Gouda, Hirtenkäse, Gorgonzola, Mozzarella"
+},
+{
+"n": "Pizza Hot",
+"d": "Salami, Zwiebeln, scharfe Peperoni, Hirtenkäse, Oliven und Käse"
+},
+{
+"n": "Pizza Heike",
+"d": "Holländische Sauce, Putenfleisch, frische Champignons und Käse"
+},
+{
+"n": "Pizza Kentucky",
+"d": "Hähnchenfleisch, Ananas, Curry und Käse"
+},
+{
+"n": "Pizza Spezial",
+"d": "Thunfisch, Hack, Zwiebeln, Paprika, frischer Knoblauch und Käse"
+},
+{
+"n": "Pizza Gyros",
+"d": "Gyros, Zwiebeln, Tzatziki, Paprika und Käse"
+},
+{
+"n": "Pizza Türkisch",
+"d": "türkische Knobiwurst, Zwiebeln, Paprika und Käse"
+},
+{
+"n": "Pizza Fungi-Schinken",
+"d": "Champignons, Formschinken und Käse"
+},
+{
+"n": "Pizza Vierjahreszeiten",
+"d": "Salami, Formschinken, Zwiebeln und Champignons"
+},
+{
+"n": "Pizza Broccoli",
+"d": "Tomaten, Zwiebeln, Mozzarella, Broccoli und Käse"
+},
+{
+"n": "Pizza Hotdog",
+"d": "Currywurst, Röstzwiebeln, Ketchup, Dänische Sauce, Gewürzgurken"
+},
+{
+"n": "Pizza Leo",
+"d": "Pute, Broccoli, Sauce Hollandaise"
+},
+{
+"n": "Pizza Dino",
+"d": "würziges Beef, Zwiebeln, Paprika, frische Champignons und BBQ-Sauce"
+},
+{
+"n": "Pizza Fred",
+"d": "Hähnchenbrustfilet, frische Champignons, Zwiebeln und holländische Sauce"
+},
+{
+"n": "Pizza Wilma",
+"d": "saftiger Formschinken, Broccoliröschen, goldgelber Mais, Ananas und Curry"
+},
+{
+"n": "Pizza Heike Geröllheimer",
+"d": "Jumbo-Garnelen, auf lockerem Teigboden mit frischen Tomaten, Zwiebeln und frischer Knoblauch"
+},
+{
+"n": "Pizza Barny Geröllheimer",
+"d": "Herzhafte Salami, Hirtenkäse, frische Champignons, frische Paprika und milde Peperoni"
+},
+{
+"n": "Pizza Betty Geröllheimer",
+"d": "zartes Putenbrustfilet, Broccoliröschen, Champignons und Sauce Hollandaise"
+},
+{
+"n": "Pizza Izmir",
+"d": "Thunfisch, frische Champignons, Paprika, milde Peperoni und Zwiebeln"
+},
+{
+"n": "Pizza Asien",
+"d": "Hähnchenbrustfilet, Broccoli, Mais, frische Tomaten und Sauce Hollandaise"
+},
+{
+"n": "Pizza Western",
+"d": "würziges Rinderhack, Formschinken, Mozzarella, Jalapenos und BBQ-Sauce"
+},
+{
+"n": "Pizza Sonnentempel",
+"d": "zartes Hähnchenbrustfilet, goldgelber Mais, Ananas und Sauce Hollandaise"
+},
+{
+"n": "Pizza Chicken & Spinat",
+"d": "zartes Hähnchenbrustfilet, Blattspinat, Knoblauch"
+},
+{
+"n": "Pizza Chicken & Curry",
+"d": "zartes Hähnchenbrustfilet, Mozzarella, Ananas und Curry"
+},
+{
+"n": "Pizza Mino Spezial",
+"d": "Formschinken, Salami, Hackfleisch, frische Champignons, Zwiebeln, Oliven, Paprika und milde Peperoni"
+},
+{
+"n": "Pizza Texas",
+"d": "Formschinken, Beef, Mais und BBQ-Sauce"
+},
+{
+"n": "Party Pizza",
+"d": "40 × 60 cm Pizza mit Tomatensauce, Käse und 4 weiteren Belägen nach Wahl"
+}
+],
+"calzone": [
+{
+"n": "Calzone Salami",
+"d": "Pizzateigtasche gefüllt mit Salami"
+},
+{
+"n": "Calzone Schinken",
+"d": "Pizzateigtasche gefüllt mit Formschinken"
+},
+{
+"n": "Calzone Hackfleisch",
+"d": "Pizzateigtasche gefüllt mit Hackfleisch"
+},
+{
+"n": "Calzone Al Tonno",
+"d": "Pizzateigtasche gefüllt mit Thunfisch"
+},
+{
+"n": "Calzone Hawaii",
+"d": "Pizzateigtasche gefüllt mit Formschinken, Ananas"
+},
+{
+"n": "Calzone Classico",
+"d": "Pizzateigtasche gefüllt mit Salami, Formschinken"
+},
+{
+"n": "Calzone Spezial",
+"d": "Pizzateigtasche gefüllt mit Thunfisch, Krabben, Knoblauch"
+},
+{
+"n": "Calzone Gyros",
+"d": "Pizzateigtasche gefüllt mit Gyros, Tzatziki"
+}
+],
+"croques": [
+{
+"n": "Croque Madame",
+"d": "Tomaten, Käse"
+},
+{
+"n": "Croque Salami",
+"d": "Tomaten, Käse, Salami"
+},
+{
+"n": "Croque Schinken",
+"d": "Tomaten, Käse, Formschinken"
+},
+{
+"n": "Croque Vegetarisch",
+"d": "Tomaten, Käse, Gurken, Mais, Champignons"
+},
+{
+"n": "Croque Hawaii",
+"d": "Käse, Formschinken, Ananas"
+},
+{
+"n": "Croque Thunfisch",
+"d": "Tomaten, Käse, Thunfisch"
+},
+{
+"n": "Croque Champignons",
+"d": "Tomaten, Käse, Champignons, Formschinken"
+},
+{
+"n": "Croque Spargel",
+"d": "Tomaten, Käse, Spargel, Formschinken"
+},
+{
+"n": "Croque Hirtenkäse",
+"d": "Tomaten, Käse, Hirtenkäse, Zwiebeln"
+},
+{
+"n": "Croque Hähnchen",
+"d": "Tomaten, Zwiebeln, Käse, Hähnchen"
+},
+{
+"n": "Croque Pute",
+"d": "Käse, Pute, Mais"
+},
+{
+"n": "Croque Super Spezial",
+"d": "Tomaten, Käse, Salami, Formschinken, Gurke"
+},
+{
+"n": "Croque Mega",
+"d": "Tomaten, Käse, doppelt Salami, doppelt Formschinken, Gurken, Champignons, Spargel"
+},
+{
+"n": "Croque Pute II",
+"d": "Käse, Pute, Ananas"
+},
+{
+"n": "Croque Mr. Croque Spezial",
+"d": "Tomaten, Käse, doppelt Formschinken, doppelt Hirtenkäse, Champignons"
+},
+{
+"n": "Croque Türkisch",
+"d": "Tomaten, Käse, Knoblauchwurst, Gurken"
+},
+{
+"n": "Croque Ei",
+"d": "Tomaten, Käse, Salami, Champignons, Ei"
+},
+{
+"n": "Croque Gyros",
+"d": "Gyros, Hirtenkäse, Zwiebeln und Paprika"
+},
+{
+"n": "Croque Chicken Crossies",
+"d": "mit Chicken Crossies, Zwiebeln und Paprika"
+},
+{
+"n": "Croque Merle",
+"d": "Tomaten, Käse, Hack, Zwiebeln, Paprika, Hirtenkäse"
+},
+{
+"n": "Croque Cashagen",
+"d": "Tomaten, Käse, Formschinken, Salami, Pute und Peperoni"
+}
+],
+"pizzabroetchen": [
+{
+"n": "Pizzabrot 26 cm",
+"d": "mit Käse überbacken und einer Sauce nach Wahl"
+},
+{
+"n": "Pizzabrot 36 cm",
+"d": "mit Käse überbacken und einer Sauce nach Wahl"
+},
+{
+"n": "Mr. Croque Pizzabrötchen (7 Stück) mit Knobisauce",
+"d": "mit Formschinken, Salami oder Käse dazu Knoblauchsauce"
+},
+{
+"n": "Ein halbes Knoblauchbrot",
+"d": "Ein halbes Knoblauchbrot mit frischem Knoblauch"
+},
+{
+"n": "Knoblauchbrot",
+"d": "mit einer Sauce nach Wahl"
+},
+{
+"n": "Knoblauchbaguette"
+}
+],
+"fladenbrote": [
+{
+"n": "Fladenbrot Salami",
+"d": "Salami, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Schinken",
+"d": "Formschinken, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Thunfisch",
+"d": "Thunfisch, Zwiebeln, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Hawaii",
+"d": "Formschinken, Ananas, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Vegetarisch",
+"d": "Broccoli, Champignons, Mais, Hirtenkäse, Tomaten, Gurken und Salat"
+},
+{
+"n": "Fladenbrot Gyros",
+"d": "Gyros, Hirtenkäse, Zwiebeln, Tomaten, Gurken und Salat"
+},
+{
+"n": "Fladenbrot Pute",
+"d": "Putenbrust, Broccoli, Ei, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Maxi",
+"d": "doppelt Salami, doppelt Formschinken, Champignons, Tomaten, Gurken, Käse und Salat"
+},
+{
+"n": "Fladenbrot Türkisch",
+"d": "Hirtenkäse, Tomaten, Gurken, Käse und Knobiwurst"
+},
+{
+"n": "Big Dürüm",
+"d": "Hähnchenfleisch, Bauernsalat, Zwiebeln, hausgemachte Cocktailsauce und Tzatziki"
+}
+],
+"salate": [
+{
+"n": "Großer gemischte Salat",
+"d": "grüner Salat, Tomaten, Gurken, Mais und Deko"
+},
+{
+"n": "Hirtensalat",
+"d": "gemischter Salat, Hirtenkäse, Zwiebeln und Peperoni"
+},
+{
+"n": "Tomatensalat",
+"d": "mit Zwiebeln, Oliven"
+},
+{
+"n": "Sabine Salat",
+"d": "gemischter Salat, Käse und Putenbrust"
+},
+{
+"n": "Chefsalat",
+"d": "gemischter Salat, Formschinken, Käse und Ei"
+},
+{
+"n": "Salat Mozzarella",
+"d": "mit Tomaten, Mozzarella"
+},
+{
+"n": "Nizza-Salat",
+"d": "gemischter Salat, Thunfisch, Zwiebeln, Gurke und Ei"
+},
+{
+"n": "Mr. Croque-Salat",
+"d": "gemischter Salat und von jedem etwas"
+},
+{
+"n": "Salat Spezial",
+"d": "gemischter Salat, Salami, Formschinken, Ei und Käse"
+},
+{
+"n": "Gurkensalat",
+"d": "gemischter Salat mit vielen Gurken"
+},
+{
+"n": "Hawaii-Salat",
+"d": "gemischter Salat, Formschinken, Ananas, Ei und Käse"
+},
+{
+"n": "Hähnchen Salat",
+"d": "gemischter Salat, Hähnchensticks und Käse"
+},
+{
+"n": "Bauernsalat",
+"d": "(Kleine Schale) mit hausgemachter Sauce ist gemischt mit frische Salat, Gurken, Tomaten, Karotten, Paprika, Oliven, Peperoni, Mais und Deko. Ohne ½ Brot"
+},
+{
+"n": "„Big“ Bauernsalat",
+"d": "(Große Schale) mit Sauce nach Wahl. ist gemischt mit frische Salat, Gurken, Tomaten, Karotten, Paprika, Oliven, Peperoni, Mais und Deko. Mit ½ Brot"
+}
+],
+"nudeln": [
+{
+"n": "Spaghetti Napoli",
+"d": "mit Tomatensauce"
+},
+{
+"n": "Spaghetti Pute",
+"d": "mit Champignons und Zwiebeln in Rahmsauce"
+},
+{
+"n": "Spaghetti Bolognese",
+"d": "mit Hackfleischsauce"
+},
+{
+"n": "Spaghetti Frutti di Mare",
+"d": "mit Meeresfrüchten, würziger Tomatensauce und Knoblauch"
+},
+{
+"n": "Spaghetti Carbonara",
+"d": "mit Formschinken, Eigelb in Sahnesauce"
+},
+{
+"n": "Spaghetti Gorgonzola",
+"d": "mit Formschinken, Spinat in Gorgonzola-Sauce mit Käse überbacken"
+},
+{
+"n": "Spaghetti Hawaii",
+"d": "mit Formschinken, Ananas, Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Maccaroni Romana",
+"d": "mit Garnelen, Tomatensauce, frischer Knoblauch und Gouda überbacken"
+},
+{
+"n": "Maccaroni Al Forno",
+"d": "mit Hackfleischsauce, Formschinken und Käse überbacken"
+},
+{
+"n": "Maccaroni Huhn",
+"d": "mit Hühnerfleisch, Champignons, Formschinken, Rahmsauce mit Käse überbacken"
+},
+{
+"n": "Maccaroni Broccoli",
+"d": "mit Champignons, Broccoli in Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Maccaroni Hawaii",
+"d": "mit Formschinken, Ananas in Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Maccaroni Pute",
+"d": "mit Putenfleisch, Zwiebeln, Paprika in Tomatensahnesauce mit Käse überbacken"
+},
+{
+"n": "Kräuter Maccaroni",
+"d": "mit Broccoli, Paprika, Champignons in Kräutersauce mit Käse überbacken"
+},
+{
+"n": "Tortellini",
+"d": "Formschinken in Sahne-Sauce"
+},
+{
+"n": "Tortellini Panna",
+"d": "Formschinken, frische Champignons, in Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Tortellini Venezia",
+"d": "Putenfleisch, frische Champignons, Rahmsauce mit Käse überbacken"
+},
+{
+"n": "Tortellini Gorgonzola",
+"d": "Spinat in pikanter Gorgonzolasauce"
+},
+{
+"n": "Kräuter Tortellini",
+"d": "mit Broccoli, Paprika, Champignons in Kräutersauce mit Käse überbacken"
+},
+{
+"n": "Nudelpfanne 7",
+"d": "Pute in Ananas- Sahnesauce, überbacken mit ½ Brot"
+},
+{
+"n": "Nudelpfanne 4",
+"d": "mit Pute, Champignons, Broccoli in Sahnesauce, überbacken mit ½ Brot"
+},
+{
+"n": "Nudelpfanne Totale",
+"d": "verschiedene Nudelsorten mit Broccoli, Champignons, Paprika in Tomatensauce mit Käse überbacken mit ½ Brot"
+},
+{
+"n": "Nudelpfanne Mafioso",
+"d": "verschiedene Nudelsorten mit Formschinken, Champignons, Hackfleischsauce und Ei mit Käse überbacken mit ½ Brot"
+},
+{
+"n": "Nudelpfanne Euro",
+"d": "verschiedene Nudelsorten mit geschnetzeltem Hähnchenbrustfilet in Champignonrahmsauce mit ½ Brot"
+},
+{
+"n": "Lasagne",
+"d": "Mit Formschinken, Hackfleischsauce und Eier mit Käse überbacken mit ½ Brot"
+}
+],
+"reis": [
+{
+"n": "Reispfanne Vegetarisch",
+"d": "Broccoli, frische Tomaten, frische Champignons, Mais, Zwiebeln, Paprika mit Käse überbacken"
+},
+{
+"n": "Reis „Hamburg“",
+"d": "Putenfleisch, Champignons, frische Tomaten"
+},
+{
+"n": "Reispfanne mit Huhn",
+"d": "Hühnerfleisch, Champignons, Paprika in Sahnesauce"
+},
+{
+"n": "Reispfanne alla Padavana",
+"d": "Champignons, Paprika, Tomaten in Sahne-Rahm-Sauce und Käse überbacken"
+},
+{
+"n": "Mr. Croque Reis",
+"d": "Hühnerfleisch, Champignons, Paprika, Tomaten in Sahne-Rahm-Sauce und Käse überbacken"
+}
+],
+"indisch": [
+{
+"n": "Chicken Masala",
+"d": "Hähnchenfleisch mit Zwiebeln, frische Champignons, Knoblauch & Reis (scharf)"
+},
+{
+"n": "Chicken Curry",
+"d": "Hähnchenfilet in Tomatensauce mit indischen Gewürzen, dazu Basmati-Reis (mittelscharf)"
+},
+{
+"n": "Chicken Saag",
+"d": "Hähnchenfleisch mit Zwiebeln, Spinat und Knoblauch in roter Currysauce mit Reis"
+},
+{
+"n": "Chicken Jalfrise",
+"d": "Hähnchenbrustfilet mit gebratenem frischem Gemüse in Tomaten-Sahnesauce mit indischen Gewürzen (scharf) mit Reis"
+},
+{
+"n": "Indische Gemüsepfanne",
+"d": "mit Blumenkohl, Kartoffeln, Broccoli, Champignons, Paprika, indischer Currysauce und Brot (scharf)"
+},
+{
+"n": "Pute",
+"d": "mit Pute Kartoffeln, Champignons, Knoblauch, indische Gewürze in Tomatensauce dazu Reis (scharf)"
+}
+],
+"auflaeufe": [
+{
+"n": "Gebratenes Gemüse",
+"d": "mit Champignons, Zwiebeln, Broccoli, Paprika, Kartoffeln, dazu 1 Becher Knoblauchsauce oder Tzatziki mit ½ Brot"
+},
+{
+"n": "Broccolipfanne",
+"d": "mit Zwiebeln, Kartoffeln, Hirtenkäse und Champignons, in Sahnesauce mit ½ Brot"
+},
+{
+"n": "Broccoliauflauf",
+"d": "mit Formschinken in Sahnesauce mit ½ Brot"
+},
+{
+"n": "Blumenkohl-Broccoli",
+"d": "mit Formschinken in Tomaten-Sahnesauce mit ½ Brot"
+},
+{
+"n": "Champignon-Broccoli",
+"d": "in Rahmsahnesauce mit ½ Brot"
+},
+{
+"n": "Kartoffelauflauf",
+"d": "mit Formschinken in Rahmsauce mit ½ Brot"
+},
+{
+"n": "Kartoffel-Blumenkohlauflauf",
+"d": "mit Formschinken in Sahnesauce mit ½ Brot"
+},
+{
+"n": "Kartoffel-Broccoli",
+"d": "mit Formschinken in Sahnesauce mit ½ Brot"
+},
+{
+"n": "Kartoffel-Spinat",
+"d": "in Rahmsahnesauce mit ½ Brot"
+},
+{
+"n": "Gemüsepfanne",
+"d": "mit Champignons, Broccoli, Blumenkohl, Kartoffeln in Sahnesauce und Sauce Hollandaise mit ½ Brot"
+},
+{
+"n": "Champignonpfanne",
+"d": "mit Putenfleisch, Kartoffeln, Zwiebeln, Sahne-Rahmsauce mit ½ Brot"
+},
+{
+"n": "Gemüsepfanne 2",
+"d": "mit Blumenkohl, Champignons, Broccoli, in Kräutersauce mit ½ Brot"
+}
+],
+"schnitzel": [
+{
+"n": "Spargel-Schnitzel",
+"d": "Spargel, Broccoli, Sauce Hollandaise mit Pommes Frites und Salat"
+},
+{
+"n": "Jägerschnitzel",
+"d": "Schnitzel paniert mit Jägersauce mit Pommes Frites und Salat"
+},
+{
+"n": "Zigeunerschnitzel",
+"d": "Schnitzel paniert mit Zigeunersauce mit Pommes Frites und Salat"
+},
+{
+"n": "2 Schnitzel",
+"d": "paniert mit Champignons in Kräutersauce mit Pommes Frites und Salat"
+},
+{
+"n": "2 Schnitzel",
+"d": "paniert mit Broccoli und Champignons in Tomatensahnesauce mit Käse überbacken"
+},
+{
+"n": "3 Schnitzel",
+"d": "mit Zitrone mit Pommes Frites und Salat"
+},
+{
+"n": "2 Schnitzel",
+"d": "mit Ananas und Formschinken in Sahnesauce mit Käse überbacken mit Pommes Frites und Salat"
+},
+{
+"n": "2 Schnitzel",
+"d": "mit Gorgonzola-Sahnesauce mit Pommes Frites und Salat"
+},
+{
+"n": "2 Pfeffer-Schnitzel",
+"d": "in Pfeffer-Rahmsauce mit Pommes Frites und Salat"
+},
+{
+"n": "2 Schnitzel",
+"d": "mit Spiegeleiern"
+},
+{
+"n": "Schnitzel mit Gemüse",
+"d": "2 Schnitzel mit gebratenen Gemüse"
+}
+],
+"haehnchen": [
+{
+"n": "Hähnchenbrustfilet",
+"d": "2 gegrillte Filets mit Kräuterbutter"
+},
+{
+"n": "Hähnchenbrustfilet",
+"d": "2 gegrillte Filets Champignons in Sahnesauce"
+},
+{
+"n": "Hähnchenbrustfilet",
+"d": "2 gegrillte Filets mit Champignons in Rahmsauce"
+},
+{
+"n": "Hühnerfleisch",
+"d": "mit Champignons, Paprika in Sahnesauce und mit Käse überbacken"
+},
+{
+"n": "Hühnerfleisch",
+"d": "mit Broccoli, Champignons, in Tomatensauce und mit Käse überbacken"
+},
+{
+"n": "Hühnerfleisch",
+"d": "mit Champignons in Curry-Sahnesauce"
+},
+{
+"n": "Hühnerfleisch",
+"d": "mit Broccoli, Champignons, Zwiebeln, in Tomatensauce und mit Käse überbacken"
+},
+{
+"n": "Hühnerpfanne",
+"d": "zwei gegrillte Hähnchenbrustfilets, Paprika, Zwiebeln, Champignons in Rahmsauce mit Käse überbacken"
+},
+{
+"n": "Huhn Hawaii",
+"d": "Hühnerfleisch mit Ananas und Formschinken in Currysauce mit Käse überbacken"
+},
+{
+"n": "Hähnchenfleisch",
+"d": "mit verschiedenem gebratenem Gemüse in Rahmsauce"
+},
+{
+"n": "2 Putensteaks",
+"d": "gegrillt mit Champignons und frischen Zwiebeln mit Pommes Frites und Salat"
+},
+{
+"n": "2 Putensteaks",
+"d": "gegrillt mit Rahmsauce, Champignons und frischen Zwiebeln mit Pommes Frites und Salat"
+},
+{
+"n": "2 Putensteaks",
+"d": "gegrillt mit Kräuterbutter mit Pommes Frites und Salat"
+},
+{
+"n": "Putenfleisch",
+"d": "mit Paprika, Champignons, Zwiebeln in Rahmsauce und mit Käse überbacken mit Pommes Frites und Salat"
+},
+{
+"n": "Putenfleisch",
+"d": "mit Broccoli, Champignons, in Tomatensauce und mit Käse überbacken mit Pommes Frites und Salat"
+},
+{
+"n": "Putenfleisch",
+"d": "mit Blumenkohl, Paprika und Champignons, in Sahnesauce mit Pommes Frites und Salat"
+},
+{
+"n": "Pute Hawaii",
+"d": "Putenfleisch mit Ananas und Formschinken in Currysauce mit Käse überbacken mit Pommes Frites und Salat"
+},
+{
+"n": "Putenpfanne",
+"d": "mit verschiedene frischem Gemüse in Rahmsauce"
+},
+{
+"n": "10 Chicken Nuggets oder Wings",
+"d": "mit Pommes Frites"
+},
+{
+"n": "15 Chicken Nuggets oder Wings",
+"d": "mit Pommes Frites"
+},
+{
+"n": "20 Chicken Nuggets oder Wings",
+"d": "mit Pommes Frites"
+}
+],
+"griechisch": [
+{
+"n": "Lammkotelett",
+"d": "(6 Stück) mit Kräuterbutter, Pommes Frites und Salat"
+},
+{
+"n": "Gyros",
+"d": "Broccoli, Champignons, Zwiebeln und Kräutersauce mit Käse überbacken mit Salat und Pommes"
+},
+{
+"n": "Gyros",
+"d": "Leckeres Fleisch, kräftig gewürzt mit Zwiebeln dazu 1 Becher Tzatziki"
+},
+{
+"n": "Gyros",
+"d": "Mit Paprika, Zwiebeln, Champignons und Tzatziki"
+},
+{
+"n": "Gyros",
+"d": "Mit Broccoli in Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Gyros",
+"d": "Mit Champignons und Zwiebeln in Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Gyros-Auflauf",
+"d": "In Sahnesauce mit Käse überbacken"
+},
+{
+"n": "Gyros",
+"d": "Mit Hirtenkäse überbacken mit Tzatziki"
+},
+{
+"n": "Gyros",
+"d": "Mit Broccoli, Champignons, Blumenkohl und Zwiebel in Rahmsauce mit Käse überbacken"
+},
+{
+"n": "Gyros Samos mit Tzatziki",
+"d": "halb Gyros, halb Calamari und Tzatziki"
+}
+],
+"grill": [
+{
+"n": "Delphi-Teller",
+"d": "Gyros, 1 Hähnchensteak, 1 Lammkotelett, 1 Putensteak und Tzatziki"
+},
+{
+"n": "Akropolis Grillplatte für 2 Personen",
+"d": "3 Putensteaks, 3 Hähnchenbrustfilets, Gyros, Tzatziki und Salat"
+},
+{
+"n": "Grillteller „Korfu“ für 1 Person",
+"d": "für 1 Person mit Putensteak, Hähnchensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillteller „Korfu“ für 2 Personen",
+"d": "für 2 Personen mit Putensteak, Hähnchensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillteller „Kreta“ für 1 Person",
+"d": "für 1 Person mit Hähnchensteak, Lammkotelett, Putensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillteller „Korfu“ für 2 Personen",
+"d": "für 2 Personen mit Hähnchensteak, Lammkotelett, Putensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillteller „Athen“ für 1 Person",
+"d": "für 1 Person mit Hacksteak, Putensteak, Hähnchensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillteller „Athen“ für 2 Personen",
+"d": "für 2 Personen mit Hacksteak, Putensteak, Hähnchensteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Mykonos- Teller für 1 Person",
+"d": "für 1 Person mit Putensteak, kl. Hacksteak, Gyros Salat und Tzatziki"
+},
+{
+"n": "Mykonos - Teller für 2 Personen",
+"d": "für 2 Personen mit Putensteak, kl. Hacksteak, Gyros Salat und Tzatziki"
+},
+{
+"n": "Grillteller Roma (für 1 Person)",
+"d": "2X Hacksteak, Gyros, Salat und Tzatziki"
+},
+{
+"n": "Grillmeister-Teller",
+"d": "Mit Hähnchensteak, Putensteak, Hacksteak, Salat und Tzatziki"
+},
+{
+"n": "Putensteak",
+"d": "mit gebratenen Champignons und Zwiebeln"
+},
+{
+"n": "Puten und Hähnchensteak",
+"d": "mit Champignons, Zwiebeln, in leckerer Kräuterbutter"
+},
+{
+"n": "Lammkotelett",
+"d": "(6 Stück) mit Kräuterbutter, Pommes Frites und Salat"
+}
+],
+"fisch": [
+{
+"n": "Calamares mit Knobisauce",
+"d": "mit Knoblauchsauce Salat und Fladenbrot oder Pommes Frites"
+},
+{
+"n": "Scampis",
+"d": "mit Champignon-Rahmsauce"
+},
+{
+"n": "Scampis Mafia",
+"d": "mit Peperoni in Tomatensauce"
+}
+],
+"burger": [
+{
+"n": "Jumbo Chicken Crossies Burger",
+"d": "Chicken Crossies, Mayo, Ketchup und Eisbergsalat, mit Pommes Frites"
+},
+{
+"n": "Jumbo Hamburger",
+"d": "Jumbo-Burger mit Pommes"
+},
+{
+"n": "Jumbo Cheeseburger",
+"d": "Jumbo-Burger mit Pommes"
+},
+{
+"n": "Jumbo Gyrosburger",
+"d": "Jumbo-Burger mit Pommes"
+},
+{
+"n": "Jumbo Chickenburger",
+"d": "Jumbo-Burger mit Pommes"
+},
+{
+"n": "Chili Cheeseburger",
+"d": "mit Käse und Pommes"
+},
+{
+"n": "Mr. Croque-Big-Burger",
+"d": "mit doppelt Fleisch und Pommes"
+}
+],
+"beilagen": [
+{
+"n": "Reis 1. Portion",
+"d": "1 Schale"
+},
+{
+"n": "Pommes mit Knobisauce",
+"d": "mit Käse überbacken und Knobi-Sauce"
+},
+{
+"n": "Peperoni 1. Portion",
+"d": "1 Schale"
+},
+{
+"n": "Oliven 1. Portion",
+"d": "1 Schale"
+},
+{
+"n": "Hirtenkäse 1. Portion",
+"d": "1 Portion"
+},
+{
+"n": "Pommes Frites",
+"d": "1 Portion"
+},
+{
+"n": "Kroketten",
+"d": "Kroketten 1 Portion"
+},
+{
+"n": "Currywurst",
+"d": "mit Pommes Frites und Curry-Sauce"
+},
+{
+"n": "Chili con Carne",
+"d": "Pikante Hackfleischsauce mit roten Bohnen, Paprika, Zwiebeln, Mais, frischen Tomaten und Knoblauch – scharf gewürzt, serviert mit Brot"
+},
+{
+"n": "Bauernfrühstück",
+"d": "Formschinkenspeck, Zwiebeln, Kartoffeln, Ei mit Brot und Salat"
+},
+{
+"n": "Tortilla Chips mit Chilisauce",
+"d": "mit Käse überbacken und Chilisauce"
+},
+{
+"n": "Knoblauchsauce",
+"d": "125g Becher"
+},
+{
+"n": "Americansauce",
+"d": "125g Becher"
+},
+{
+"n": "Chilisauce",
+"d": "125g Becher"
+},
+{
+"n": "Remoulade",
+"d": "125g Becher"
+},
+{
+"n": "Holländische Sauce",
+"d": "125g Becher"
+},
+{
+"n": "Dänische Remoulade",
+"d": "125g Becher"
+},
+{
+"n": "Tzatziki",
+"d": "125g Becher"
+},
+{
+"n": "Tomaten-Ketchup",
+"d": "125g Becher"
+},
+{
+"n": "Mayonnaise",
+"d": "125g Becher"
+},
+{
+"n": "Joghurt Dressing",
+"d": "125g Becher"
+},
+{
+"n": "Curry-Gewürz-Ketchup",
+"d": "125g Becher"
+},
+{
+"n": "Italien-Dressing",
+"d": "125g Becher"
+},
+{
+"n": "Barbecue Sauce BBQ",
+"d": "125g Becher"
+}
+],
+"getraenke": [
+{
+"n": "Red Bull Energy Drink Tropical 0.25l (EINWEG)"
+},
+{
+"n": "Monster Original 0.5l"
+},
+{
+"n": "Durstlöscher Eistee Pfirsich 0.5l"
+},
+{
+"n": "Capri-Sun Multivitamin 200 ml"
+},
+{
+"n": "Capri-Sun Monster Alarm 200 ml"
+},
+{
+"n": "Capri-Sun „Jungle Drink“ 200ml"
+},
+{
+"n": "Orangen Nektar 1,5l Flasche"
+},
+{
+"n": "Coca-Cola Light 1l Flasche"
+},
+{
+"n": "Coca-Cola Zero 1l Flasche"
+},
+{
+"n": "Coca-Cola 1L"
+},
+{
+"n": "Coca Cola 0,33l Dose"
+},
+{
+"n": "Mezzo-Mix 1l Flasche"
+},
+{
+"n": "Mezzo Mix 0.33l"
+},
+{
+"n": "Fanta 1l Flasche"
+},
+{
+"n": "Fanta 0,33l"
+},
+{
+"n": "Sprite 1l Flasche"
+},
+{
+"n": "Sprite 0,33l Dose"
+},
+{
+"n": "Fanta Mango-Drachenfrucht 0,33l"
+},
+{
+"n": "Fanta Exotic 0,33l"
+},
+{
+"n": "Energy „NRGY“ 0,25l Dose"
+},
+{
+"n": "Wasser Still 1,5l Flasche"
+},
+{
+"n": "Wasser Classic mit Kohlensäure 1,5l Flasche"
+},
+{
+"n": "Uludağ Gazoz 0,33l"
+},
+{
+"n": "Ayran Special"
+}
+]
+}

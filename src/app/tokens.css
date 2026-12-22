@@ -1,0 +1,42 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.875rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5rem;
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --text-title: clamp(1.5rem, 1vw + 1.1rem, 2.125rem);
+  --text-list: clamp(1.5rem, 1.5vw + 0.8rem, 2.25rem);
+  --text-section: clamp(2.375rem, 3.6vw + 1rem, 4.5rem);
+  --text-page: clamp(2.75rem, 5vw + 1rem, 6rem);
+  --text-riesig: clamp(2.5rem, 7.6vw, 7.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-szene: 1100ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 40px; --section-gap: 152px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300; --z-modal: 400;
+
+  /* Anthrazit und Creme sind leicht zum Rot der Marke getönt */
+  --color-kohle: oklch(0.172 0.008 35); --color-kohle-2: oklch(0.225 0.01 35); --color-kohle-3: oklch(0.29 0.012 35);
+  --color-creme: oklch(0.956 0.013 75); --color-creme-2: oklch(0.915 0.02 72); --color-creme-3: oklch(0.86 0.024 70);
+  --color-tinte: oklch(0.205 0.012 35); --color-tinte-2: oklch(0.415 0.018 40);
+  --color-creme-leise: oklch(0.785 0.016 70);
+  --color-rot: oklch(0.535 0.215 27.5); --color-rot-tief: oklch(0.45 0.185 27.5);
+  --color-linie-hell: oklch(0.205 0.012 35 / 0.16); --color-linie-dunkel: oklch(0.956 0.013 75 / 0.17);
+  --color-schleier: oklch(0.14 0.008 35 / 0.82); --color-schleier-aus: oklch(0.14 0.008 35 / 0);
+
+  --color-paper: var(--color-creme); --color-paper-2: var(--color-creme-2); --color-paper-3: var(--color-creme-3);
+  --color-ink: var(--color-tinte); --color-ink-2: var(--color-tinte-2); --color-muted: var(--color-tinte-2);
+  --color-rule: var(--color-linie-hell);
+  --color-accent: var(--color-rot); --color-accent-ink: var(--color-creme); --color-focus: var(--color-rot);
+  --font-display: "League Spartan Variable", "Century Gothic", sans-serif;
+  --font-body: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 6px; --radius-knopf: 6px; --rule-hair: 1px;
+  --tracking-display: -0.025em;
+}
+.dunkel {
+  --color-paper: var(--color-kohle); --color-paper-2: var(--color-kohle-2); --color-paper-3: var(--color-kohle-3);
+  --color-ink: var(--color-creme); --color-ink-2: var(--color-creme-leise); --color-muted: var(--color-creme-leise);
+  --color-rule: var(--color-linie-dunkel); --color-focus: var(--color-creme);
+}
+.rot {
+  --color-paper: var(--color-rot); --color-paper-2: var(--color-rot-tief);
+  --color-ink: var(--color-creme); --color-ink-2: var(--color-creme); --color-muted: var(--color-creme);
+  --color-rule: var(--color-linie-dunkel); --color-focus: var(--color-creme);
+}
