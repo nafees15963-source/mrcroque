@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Bildnachweise", alternates: { canonical: "/bildnachweise" }, robots: { index: false } };
 
 const pexels: [string, number][] = [
-  ["Pizza im Einstieg und in der Bestellszene der Startseite, bearbeitet", 35017345], ["Salami auf dieser Pizza, bearbeitet", 7970641], ["Pizza in der Uhr zu den Öffnungszeiten", 803290], ["Pizza mit Salami und Basilikum", 7970641],
+  ["Pizza im Einstieg der Startseite, bearbeitet", 35017345], ["Salami auf dieser Pizza, bearbeitet", 7970641], ["Pizza in der Uhr zu den Öffnungszeiten", 803290], ["Pizza mit Salami und Basilikum", 7970641],
   ["Pizzakarton, Lieferservice", 5056830], ["Pizza aus dem Karton, Abholservice", 4393520], ["Tafelrunde, Partyservice", 5791657], ["Gedeckter Tisch mit Kerzen", 5774934],
   ["Tomatensauce auf Pizzaböden", 5903539], ["Mehl über Pizzateig", 6937410], ["Hand auf Pizzateig", 20483146], ["Geteilte Pizza", 9543813],
   ["Indische Currys", 10508207], ["Calamares", 15801015], ["Glas Cola", 8879617],

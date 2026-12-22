@@ -10,7 +10,7 @@ import salami from "@/bilder/salami.jpg";
 import { kategorien } from "@/lib/speisen";
 import { MessageCircle, ShoppingBag } from "lucide-react";
 import { firma, whatsapp } from "@/lib/firma";
-import { Szene } from "@/teile/Szene";
+import { Bestellwege } from "@/teile/Bestellwege";
 import { Pizza } from "@/teile/Pizza";
 import { HeuteOffen } from "@/teile/HeuteOffen";
 import { Vorschlag, type Wahl } from "@/teile/Vorschlag";
@@ -46,7 +46,7 @@ export default function Startseite() {
         </div>
       </section>
 
-      <Szene />
+      <Bestellwege />
 
       <section className="faecher dunkel" aria-label="Lieferservice, Abholservice und Partyservice">
         <Link href="/leistungen#lieferservice" className="fach fach-1">
