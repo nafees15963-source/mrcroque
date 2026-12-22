@@ -5,7 +5,7 @@ import "@fontsource-variable/hanken-grotesk/index.css";
 import "./globals.css";
 import { Kopf } from "@/teile/Kopf";
 import { Fuss } from "@/teile/Fuss";
-import { firma, seitenUrl } from "@/lib/firma";
+import { firma, seitenUrl, veroeffentlicht } from "@/lib/firma";
 import { gruppen } from "@/lib/zeiten";
 import gebiet from "@/data/liefergebiet.json";
 
@@ -14,6 +14,7 @@ const text = "Mr. Croque Pizzaservice aus Ahrensbök. Entdecken Sie unsere Speis
 
 export const metadata: Metadata = {
   metadataBase: new URL(seitenUrl),
+  robots: { index: veroeffentlicht, follow: veroeffentlicht },
   title: { default: titel, template: "%s | Mr. Croque Ahrensbök" },
   description: text,
   keywords: ["Pizzaservice Ahrensbök", "Pizza Ahrensbök", "Lieferservice Ahrensbök", "Croque Ahrensbök", "Partyservice Ahrensbök", "Essen bestellen Ahrensbök"],
