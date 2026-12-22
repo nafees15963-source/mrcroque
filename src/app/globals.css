@@ -80,7 +80,9 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
 .held-unter { margin-top: var(--space-lg); font-family: var(--font-display); font-weight: 600; font-size: var(--text-title); line-height: 1.15; letter-spacing: -0.015em; max-width: 24ch; }
 .held-lang { margin-top: var(--space-md); max-width: 54ch; color: var(--color-ink-2); }
 .held .knoepfe { margin-top: var(--space-lg); }
-.held .heute { margin-top: var(--space-lg); }
+.held .heute { margin-top: var(--space-sm); }
+.held-angebot { margin-top: var(--space-md); padding-block: var(--space-2xs); font-weight: 600; }
+.held-angebot:hover { text-decoration-thickness: 2px; }
 .pizza { position: absolute; top: 50%; left: max(53%, calc(50% + 40px)); height: min(108%, 1000px); aspect-ratio: 1944 / 1980; transform: translateY(-50%); }
 .pizza-dreh { --grund: 92deg; position: relative; width: 100%; height: 100%; transform: rotate(var(--grund)); }
 .pizza img { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -90,6 +92,21 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
   .pizza-dreh { animation: drehen linear both; animation-timeline: scroll(root); animation-range: 0 110vh; }
   @keyframes drehen { from { transform: rotate(var(--grund)); } to { transform: rotate(calc(var(--grund) + 34deg)); } }
 }
+
+/* Szene: beim Scrollen wird ein Stück aus der Pizza gehoben */
+.szene { position: relative; height: 300svh; }
+.szene-buehne { position: sticky; top: 77px; height: calc(100svh - 77px); min-height: 520px; overflow: clip; display: grid; align-items: center; }
+.szene-bild { position: absolute; right: -2%; bottom: 0; height: 100%; width: auto; min-width: 74%; aspect-ratio: 8 / 5; object-fit: cover; mask-image: linear-gradient(to right, transparent 6%, var(--color-kohle) 38%); }
+.szene-text { position: relative; z-index: var(--z-base); display: grid; gap: var(--space-xl); justify-items: start; }
+.szene h2 { font-size: var(--text-page); font-weight: 800; max-width: 7ch; }
+.szene ul { list-style: none; margin: 0; padding: 0; width: min(100%, 21rem); }
+.szene li a { position: relative; display: flex; gap: var(--space-md); padding: var(--space-md) 0 var(--space-md) var(--space-lg); color: var(--color-ink-2); text-decoration: none; transition: color var(--dur-short); }
+.szene li a::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--color-rot); transform: scaleY(0); transform-origin: top; transition: transform var(--dur-long) var(--ease-out); }
+.szene li[data-aktiv] a, .szene li a:hover { color: var(--color-ink); }
+.szene li[data-aktiv] a::before, .szene li a:hover::before { transform: none; }
+.szene li svg { flex: none; margin-top: 2px; }
+.szene strong { display: block; font-family: var(--font-display); font-size: var(--text-title); line-height: 1.1; letter-spacing: var(--tracking-display); margin-bottom: var(--space-2xs); }
+@media (prefers-reduced-motion: reduce) { .szene { height: auto; } .szene-buehne { position: relative; top: 0; } }
 
 /* Fächer: drei Bilder wie Pizzastücke, die Schnitte laufen oben zusammen */
 .faecher { position: relative; height: min(50vw, 720px); overflow: clip; --s1o: 36.5%; --s1u: 28%; --s2o: 63.5%; --s2u: 72%; }
@@ -154,6 +171,32 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
 .leistungen a { grid-column: 2; justify-self: start; padding-block: var(--space-2xs); font-weight: 600; }
 .leistungen a:hover { text-decoration-thickness: 2px; }
 
+/* Laufband: zwei Zeilen fahren beim Scrollen gegeneinander */
+.laufband { overflow: clip; padding-top: var(--section-gap); margin-bottom: calc(var(--section-gap) * -0.4); font-family: var(--font-display); font-weight: 800; font-size: clamp(3.5rem, 11vw, 11rem); line-height: 0.98; letter-spacing: -0.04em; white-space: nowrap; }
+.laufband p { width: max-content; max-width: none; word-spacing: 0.12em; }
+.laufband p + p { color: var(--color-rot); transform: translateX(-24%); }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .laufband p { animation: band-links linear both; animation-timeline: view(); }
+    .laufband p + p { animation-name: band-rechts; }
+    @keyframes band-links { from { transform: translateX(8%); } to { transform: translateX(-38%); } }
+    @keyframes band-rechts { from { transform: translateX(-46%); } to { transform: translateX(0); } }
+
+    /* Fotos fahren im Rahmen mit, Text und Karten schieben sich hinein */
+    .ueber-bild-1, .ueber-bild-2, .dienste-bild, .paar-bild, .seite-bild, .dienst-bild { overflow: clip; }
+    :is(.ueber-bild-1, .ueber-bild-2, .dienste-bild, .paar-bild, .seite-bild, .dienst-bild, .breitbild) > img { animation: mitfahren linear both; animation-timeline: view(); }
+    @keyframes mitfahren { from { transform: scale(1.18) translateY(-6%); } to { transform: scale(1.18) translateY(6%); } }
+    .ueber-bild-2 { animation: steigen linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
+    @keyframes steigen { from { transform: translateY(96px); } }
+    .leistungen li, .merkliste li, .gang { animation: hinein linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
+    @keyframes hinein { from { transform: translateY(56px); } }
+    .abschnitt-kopf h2, .dienste h2, .uhr-kopf, .anruf h2, .anfrage-text h2 { animation: heran linear both; animation-timeline: view(); animation-range: entry 0% cover 38%; }
+    @keyframes heran { from { transform: translateX(-9%); } }
+    .kontakt-nummer { transform-origin: 0 50%; animation: wachsen linear both; animation-timeline: view(); animation-range: entry 0% cover 42%; }
+    @keyframes wachsen { from { transform: scale(0.55); } }
+  }
+}
+
 /* Speisenliste */
 .speisen { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); }
 .speisen-liste { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--gap-columns); }
@@ -184,6 +227,26 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
 }
 .party[data-seite] .party-bild { animation: party-start var(--dur-szene) 100ms var(--ease-in-out) backwards; }
 @keyframes party-start { from { clip-path: polygon(50% 0, 50% 0, 68% 100%, 32% 100%); } to { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); } }
+
+/* Anfrage */
+.anfrage { scroll-margin-top: 76px; }
+.anfrage-raster { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.anfrage-text { display: grid; gap: var(--space-lg); }
+.anfrage-text p { font-size: var(--text-lead); color: var(--color-ink-2); }
+.formular { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-lg); align-items: start; }
+.breit { grid-column: 1 / -1; }
+.feld { display: grid; gap: var(--space-xs); }
+.feld label { font-weight: 600; }
+.feld :is(input, select, textarea) { width: 100%; min-height: 52px; padding: var(--space-sm) var(--space-md); border: 1px solid var(--color-creme-leise); border-radius: var(--radius-knopf); background: var(--color-creme); color: var(--color-tinte); color-scheme: light; }
+.feld textarea { resize: vertical; display: block; }
+.feld :is(input, select, textarea):hover { border-color: var(--color-creme); }
+.feld [aria-invalid] { box-shadow: 0 0 0 3px var(--color-rot); }
+.feld-hinweis { font-weight: 600; }
+.formular-ende { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-lg); }
+.formular-ende p { flex: 1 1 16rem; color: var(--color-ink-2); font-size: var(--text-sm); }
+.formular-meldung { display: grid; gap: var(--space-md); padding: var(--space-lg); background: var(--color-kohle-3); border-radius: var(--radius-card); }
+.anfrage-fertig { display: grid; gap: var(--space-md); justify-items: start; }
+.anfrage-fertig p { font-size: var(--text-lead); color: var(--color-ink-2); }
 
 /* Liefergebiet */
 .gebiet-raster { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto 1fr; gap: var(--space-xl) var(--space-2xl); }
@@ -339,13 +402,19 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
 .leiste { display: none; }
 
 @media (max-width: 60rem) {
-  .abschnitt-kopf, .ueber-raster, .vorschlag, .dienste-raster, .speisen, .party-text, .gebiet-raster, .uhr-reihe, .kontakt-felder, .seite-raster, .paar, .dienst, .dienst:nth-of-type(odd) { grid-template-columns: minmax(0, 1fr); }
+  .abschnitt-kopf, .ueber-raster, .vorschlag, .dienste-raster, .speisen, .party-text, .gebiet-raster, .uhr-reihe, .kontakt-felder, .seite-raster, .anfrage-raster, .paar, .dienst, .dienst:nth-of-type(odd) { grid-template-columns: minmax(0, 1fr); }
   .held { min-height: 0; max-height: none; align-items: start; }
   .held-text { padding-block: var(--space-xl) min(92vw, 620px); }
   .held-name { font-size: clamp(2.5rem, 15.4vw, 8rem); }
   .held-ort { font-size: clamp(1.1rem, 6.87vw, 3.57rem); }
   .pizza { top: auto; bottom: max(-34vw, -230px); left: 50%; width: min(118vw, 800px); height: auto; transform: translateX(-46%); }
   .pizza-dreh { --grund: -84deg; }
+  .szene { height: 260svh; }
+  .szene-buehne { align-items: start; }
+  .szene-bild { right: auto; left: 0; width: 100%; min-width: 0; height: 100%; aspect-ratio: auto; object-position: 50% 100%; mask-image: none; transform: translateY(21%); }
+  .szene-text { padding-top: var(--space-lg); gap: var(--space-md); }
+  .szene h2 { max-width: none; font-size: clamp(2.25rem, 11vw, 4.5rem); }
+  .szene li a { padding-block: var(--space-xs); }
   .faecher { height: auto; display: grid; gap: var(--space-2xs); }
   .fach, .fach-1, .fach-2, .fach-3 { position: relative; inset: auto; min-height: min(72vw, 460px); display: grid; align-items: end; }
   .fach-1 { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 28px)); }
@@ -382,7 +451,9 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
 @media (max-width: 40rem) {
   .speisen-liste { columns: 1; }
   .knopf { white-space: normal; text-align: center; }
-  .held .knopf, .party .knopf { width: 100%; }
+  .held .knopf, .party .knopf, .formular .knopf { width: 100%; }
+  .party .knoepfe { width: 100%; }
+  .szene-buehne { top: 69px; height: calc(100svh - 69px - 57px); }
   .held .knoepfe { width: 100%; }
   .leistungen li { grid-template-columns: minmax(0, 1fr); }
   .leistungen a { grid-column: 1; }
@@ -393,7 +464,7 @@ h3 { font-size: var(--text-title); line-height: 1.1; }
   .gang > p { min-height: 0; }
   .karte-ort { font-size: 0.75rem; }
   .karte-hier { font-size: 0.875rem; padding: var(--space-xs); }
-  .leiste { position: fixed; inset: auto 0 0; z-index: var(--z-sticky-nav); display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid var(--color-rule); padding-bottom: env(safe-area-inset-bottom); }
+  .leiste { position: fixed; inset: auto 0 0; z-index: var(--z-sticky-nav); display: grid; grid-template-columns: 1fr 1.1fr 1.1fr; border-top: 1px solid var(--color-rule); padding-bottom: env(safe-area-inset-bottom); }
   .leiste a { display: flex; justify-content: center; align-items: center; gap: var(--space-xs); min-height: 56px; font-size: var(--text-sm); font-weight: 600; text-decoration: none; }
   .leiste a:focus-visible { outline-offset: -4px; }
   .leiste-rot { background: var(--color-rot); }

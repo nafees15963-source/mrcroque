@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Navigation, Phone, UtensilsCrossed } from "lucide-react";
-import { firma, lesbar, tel } from "@/lib/firma";
+import { MessageCircle, Phone, ShoppingBag } from "lucide-react";
+import { firma, lesbar, tel, whatsapp } from "@/lib/firma";
 
 export function Fuss() {
   return (
@@ -19,9 +19,9 @@ export function Fuss() {
         </div>
       </footer>
       <nav className="leiste dunkel" aria-label="Schnellzugriff">
-        <a href={tel(firma.telefon)} className="leiste-rot"><Phone size={20} strokeWidth={1.75} aria-hidden />Anrufen</a>
-        <a href={firma.route} target="_blank" rel="noopener noreferrer"><Navigation size={20} strokeWidth={1.75} aria-hidden />Route</a>
-        <Link href="/speisenangebot"><UtensilsCrossed size={20} strokeWidth={1.75} aria-hidden />Speisen</Link>
+        <a href={tel(firma.telefon)}><Phone size={20} strokeWidth={1.75} aria-hidden />Anrufen</a>
+        <a href={whatsapp()} target="_blank" rel="noopener noreferrer"><MessageCircle size={20} strokeWidth={1.75} aria-hidden />WhatsApp</a>
+        <a href={firma.bestellseite} target="_blank" rel="noopener noreferrer" className="leiste-rot"><ShoppingBag size={20} strokeWidth={1.75} aria-hidden />Bestellen</a>
       </nav>
     </>
   );

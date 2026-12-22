@@ -1,4 +1,4 @@
-import { firma, lesbar, tel } from "@/lib/firma";
+import { firma, lesbar, tel, whatsapp } from "@/lib/firma";
 import { MapPin, Navigation } from "lucide-react";
 
 export function Kontaktblock({ kopf = "h2" }: { kopf?: "h1" | "h2" }) {
@@ -10,7 +10,7 @@ export function Kontaktblock({ kopf = "h2" }: { kopf?: "h1" | "h2" }) {
       <div className="kontakt-felder">
         <dl>
           <div><dt>Zweite Leitung</dt><dd><a href={tel(firma.telefon2)}>{lesbar(firma.telefon2)}</a></dd></div>
-          <div><dt>Bei Störungen</dt><dd><a href={tel(firma.stoerung)}>{lesbar(firma.stoerung)}</a></dd></div>
+          <div><dt>WhatsApp und bei Störungen</dt><dd><a href={whatsapp()} target="_blank" rel="noopener noreferrer">{lesbar(firma.whatsapp)}</a></dd></div>
           <div><dt>E-Mail</dt><dd><a href={`mailto:${firma.email}`}>{firma.email}</a></dd></div>
         </dl>
         <div className="kontakt-adresse">

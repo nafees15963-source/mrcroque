@@ -6,7 +6,7 @@ export const firma = {
   ort: "Ahrensbök",
   telefon: "04525501100",
   telefon2: "04525501403",
-  stoerung: "015739078971",
+  whatsapp: "015739078971",
   email: "kontakt.mrcroque@gmail.com",
   ustId: "DE415926126",
   geo: { lat: 54.0089322, lng: 10.5739387 },
@@ -23,6 +23,10 @@ export const firma = {
 
 /** Internationale Schreibweise für tel:-Links */
 export const tel = (nummer: string) => `tel:+49${nummer.replace(/^0/, "")}`;
+
+/** Öffnet einen WhatsApp-Chat mit vorbereitetem Text */
+export const whatsapp = (text = "Hallo Mr. Croque, ich möchte gern bestellen:\n\nMeine Bestellung: \nLieferung oder Abholung: \nName und Adresse: ") =>
+  `https://wa.me/49${firma.whatsapp.replace(/^0/, "")}?text=${encodeURIComponent(text)}`;
 
 /** Gut lesbare Schreibweise, Ziffern bleiben unverändert */
 export const lesbar = (nummer: string) =>

@@ -8,6 +8,9 @@ import sauce from "@/bilder/sauce.jpg";
 import mehl from "@/bilder/mehl.jpg";
 import salami from "@/bilder/salami.jpg";
 import { kategorien } from "@/lib/speisen";
+import { MessageCircle, ShoppingBag } from "lucide-react";
+import { firma, whatsapp } from "@/lib/firma";
+import { Szene } from "@/teile/Szene";
 import { Pizza } from "@/teile/Pizza";
 import { HeuteOffen } from "@/teile/HeuteOffen";
 import { Vorschlag, type Wahl } from "@/teile/Vorschlag";
@@ -35,12 +38,15 @@ export default function Startseite() {
           <p className="held-unter">Lecker essen. Gemeinsam genießen. Wir sind für Sie da!</p>
           <p className="held-lang">Willkommen bei Mr. Croque! Entdecken Sie unsere vielfältige Auswahl an Pizza, Croques und zahlreichen weiteren Spezialitäten. Wir sind Ihr Ansprechpartner für leckeres Essen, Lieferung rund um Ahrensbök und unseren Partyservice für besondere Anlässe.</p>
           <div className="knoepfe">
-            <Link className="knopf knopf-rot knopf-gross" href="/speisenangebot">Unser Angebot entdecken</Link>
-            <Link className="knopf knopf-linie knopf-gross" href="/kontakt">Jetzt Kontakt aufnehmen</Link>
+            <a className="knopf knopf-rot knopf-gross" href={firma.bestellseite} target="_blank" rel="noopener noreferrer"><ShoppingBag size={20} strokeWidth={1.75} aria-hidden /> Jetzt online bestellen</a>
+            <a className="knopf knopf-linie knopf-gross" href={whatsapp()} target="_blank" rel="noopener noreferrer"><MessageCircle size={20} strokeWidth={1.75} aria-hidden /> Per WhatsApp bestellen</a>
           </div>
+          <Link className="held-angebot" href="/speisenangebot">Unser Angebot entdecken</Link>
           <HeuteOffen />
         </div>
       </section>
+
+      <Szene />
 
       <section className="faecher dunkel" aria-label="Lieferservice, Abholservice und Partyservice">
         <Link href="/leistungen#lieferservice" className="fach fach-1">
@@ -79,6 +85,11 @@ export default function Startseite() {
           <div><h2>Liefern, abholen, feiern</h2><LeistungenListe /></div>
         </div>
       </section>
+
+      <div className="laufband" aria-hidden="true">
+        <p>Pizza Croques Pasta Burger Salate</p>
+        <p>Schnitzel Gyros Currys Calzone Aufläufe</p>
+      </div>
 
       <section className="abschnitt">
         <div className="container">
