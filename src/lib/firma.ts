@@ -36,8 +36,8 @@ export const seitenUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
 
-/** Suchmaschinen dürfen die Seite erst aufnehmen, wenn die endgültige Adresse gesetzt ist */
-export const veroeffentlicht = Boolean(process.env.NEXT_PUBLIC_SITE_URL);
+/** Suchmaschinen dürfen nur die öffentliche Seite aufnehmen, keine Vorschau und keinen lokalen Stand */
+export const veroeffentlicht = Boolean(process.env.NEXT_PUBLIC_SITE_URL) || process.env.VERCEL_ENV === "production";
 
 export const navigation = [
   { href: "/", name: "Startseite" },

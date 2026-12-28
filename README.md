@@ -16,7 +16,7 @@ npm run dev
 | Lieferorte | `src/data/liefergebiet.json` |
 | Farben und Schriftgrößen | `src/app/tokens.css` |
 
-Vor der Veröffentlichung `NEXT_PUBLIC_SITE_URL` auf die endgültige Adresse setzen, zum Beispiel `https://www.beispiel.de`. Sie steht in Sitemap, Vorschaubild und Suchmaschinendaten. Solange sie fehlt, ist die Seite für Suchmaschinen gesperrt.
+Die öffentliche Seite bei Vercel ist für Suchmaschinen freigegeben, Vorschauen sind gesperrt. Die Adresse in Sitemap, Vorschaubild und Suchmaschinendaten kommt von Vercel. Mit `NEXT_PUBLIC_SITE_URL` lässt sie sich fest vorgeben, zum Beispiel `https://www.beispiel.de`.
 
 ## Formular für den Partyservice
 
