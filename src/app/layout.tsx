@@ -14,6 +14,7 @@ const text = "Mr. Croque Pizzaservice aus Ahrensbök. Entdecken Sie unsere Speis
 
 export const metadata: Metadata = {
   metadataBase: new URL(seitenUrl),
+  verification: { google: "W0jithltkgBnWHP09ecoGfMQWiCzfwYqVZtCVpQqqRo" },
   robots: { index: veroeffentlicht, follow: veroeffentlicht },
   title: { default: titel, template: "%s | Mr. Croque Ahrensbök" },
   description: text,
